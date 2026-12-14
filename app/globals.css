@@ -318,7 +318,6 @@ html{-webkit-text-size-adjust:100%}
 [dir=rtl] .shot figure{clip-path:none}
 .svc{transition:background .3s,padding .3s;background:transparent}
 /* draw-on icons: paths get pathLength=1 and are animated from 1 to 0 */
-[data-d]{stroke-dasharray:1;stroke-dashoffset:1}
 .clist .clw>div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start}
 /* FAQ accordion (button + animated panel instead of <details>) */
 .qa .qh{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;min-height:44px}
@@ -364,3 +363,26 @@ html{-webkit-text-size-adjust:100%}
 @media(max-width:900px){.svcs{display:none}.svcar{display:block}}
 .abimg .lit{will-change:opacity}
 .clist li{display:block}
+
+/* ---------- Load animations in CSS: they start on first paint, before JavaScript ---------- */
+@keyframes fbd-mask{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fbd-rise{from{opacity:0;transform:translateY(var(--rise,30px))}to{opacity:1;transform:none}}
+@keyframes fbd-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fbd-grow{from{transform:scaleY(0)}to{transform:none}}
+.mask>span{animation:fbd-mask 1s cubic-bezier(.16,1,.3,1) both}
+.rise{animation:fbd-rise .8s cubic-bezier(.22,1,.36,1) both}
+.ld{stroke-dasharray:1;animation:fbd-draw 1.4s ease-in-out both}
+.lg{transform-box:fill-box;transform-origin:50% 100%;animation:fbd-grow .8s cubic-bezier(.34,1.6,.64,1) both}
+.lg.h{animation-duration:.4s;animation-timing-function:ease-out}
+@media(prefers-reduced-motion:reduce){.mask>span,.rise,.ld,.lg{animation:none!important}}
+
+/* ---------- Touch targets (min ~44px tap area) ---------- */
+.dots{gap:2px}
+.dots button{position:relative;width:10px;height:10px;margin:17px 9px}
+.dots button::before{content:"";position:absolute;inset:-17px -9px}
+.dots button[aria-current]{width:28px}
+.fact a,.feat .go{display:inline-flex;align-items:center;min-height:44px}
+.copy{min-height:36px;padding-inline:14px}
+/* the tech strip always runs left-to-right, also on the Arabic page */
+.marq{direction:ltr}
+.lang a[lang=ar]{line-height:1;padding-bottom:4px}

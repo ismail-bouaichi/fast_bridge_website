@@ -6,7 +6,8 @@ import { AboutArt } from "@/components/AboutArt";
 import { Services } from "@/components/Services";
 import { Faq } from "@/components/Faq";
 import { CopyButton } from "@/components/CopyButton";
-import { Counter, Draw, IdeaRing, Marquee, MaskLine, PopGroup, Proc, Reveal, Rise, SlideIn, Wipe } from "@/components/fx";
+import { Counter, Draw, Marquee, PopGroup, Proc, Reveal, SlideIn, Wipe } from "@/components/fx";
+import { IdeaRing, MaskLine, Rise } from "@/components/hero";
 import { drawify } from "@/lib/draw";
 
 /** Inline icon whose strokes <Draw> can animate. */
@@ -480,7 +481,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                       <Draw delay={0.3 + i * 0.12} duration={0.5} as="span" style={{ display: "block" }} amount={0}>
                         <svg viewBox="0 0 24 24" aria-hidden="true">
                           <circle cx="12" cy="12" r="10" />
-                          <path d="M7 12.5L10.5 16L17 9" data-d="" pathLength={1} />
+                          <path d="M7 12.5L10.5 16L17 9" data-d="" pathLength={1} strokeDasharray={1} strokeDashoffset={1} />
                         </svg>
                       </Draw>
                       <div>

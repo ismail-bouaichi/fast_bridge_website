@@ -34,11 +34,7 @@ const HANGERS = Array.from({ length: 19 }, (_, j) => (j + 1) * 20)
     return { x, y: 60 + 200 * t * (1 - t) };
   });
 
-const draw = (delay: number) => ({
-  initial: { pathLength: 0 },
-  animate: { pathLength: 1 },
-  transition: { duration: 1.4, delay, ease: "easeInOut" as const },
-});
+const at = (s: number) => ({ animationDelay: `${s}s` });
 
 /** The hero "machine": an idea is typed, crosses the bridge, and turns into code. */
 export function Machine({ ideas, ideaLabel, note, shipped, label }: { ideas: Idea[]; ideaLabel: string; note: string; shipped: string; label: string }) {
@@ -95,7 +91,7 @@ export function Machine({ ideas, ideaLabel, note, shipped, label }: { ideas: Ide
   return (
     <section className="machine" aria-label={label}>
       <div className="wrap" ref={box}>
-        <motion.div className="mach" initial={{ opacity: 0, y: 60 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 0.8, ease: [0.22, 1, 0.36, 1] }}>
+        <div className="mach rise" style={{ animationDelay: "0.8s", animationDuration: "1s", ["--rise" as string]: "60px" }}>
           <div className="idea">
             <span className="lbl">
               <i />
@@ -108,30 +104,16 @@ export function Machine({ ideas, ideaLabel, note, shipped, label }: { ideas: Ide
           </div>
           <div className="br">
             <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-              <motion.path d="M0 132H400" stroke="#0f2539" strokeWidth={3} fill="none" {...draw(1.1)} />
-              <motion.path d="M0 60Q100 160 200 60Q300 160 400 60" stroke="#3e9a9c" strokeWidth={2.5} fill="none" {...draw(1.4)} />
+              <path d="M0 132H400" stroke="#0f2539" strokeWidth={3} fill="none" pathLength={1} className="ld" style={at(1.1)} />
+              <path d="M0 60Q100 160 200 60Q300 160 400 60" stroke="#3e9a9c" strokeWidth={2.5} fill="none" pathLength={1} className="ld" style={at(1.4)} />
               <g stroke="#0f2539" strokeWidth={3}>
                 {[0, 200, 400].map((x, i) => (
-                  <motion.path
-                    key={x}
-                    d={`M${x} 40V170`}
-                    initial={{ scaleY: 0 }}
-                    animate={{ scaleY: 1 }}
-                    transition={{ duration: 0.8, delay: 1 + i * 0.15, ease: [0.34, 1.6, 0.64, 1] }}
-                    style={{ transformBox: "fill-box", transformOrigin: "50% 100%" }}
-                  />
+                  <path key={x} d={`M${x} 40V170`} className="lg" style={at(1 + i * 0.15)} />
                 ))}
               </g>
               <g stroke="#3e9a9c" strokeWidth={1.4}>
                 {HANGERS.map((h, i) => (
-                  <motion.path
-                    key={h.x}
-                    d={`M${h.x} ${h.y}V132`}
-                    initial={{ scaleY: 0 }}
-                    animate={{ scaleY: 1 }}
-                    transition={{ duration: 0.4, delay: 1.6 + i * 0.03 }}
-                    style={{ transformBox: "fill-box", transformOrigin: "50% 100%" }}
-                  />
+                  <path key={h.x} d={`M${h.x} ${h.y}V132`} className="lg h" style={at(1.6 + i * 0.03)} />
                 ))}
               </g>
               <circle ref={pkt} r={9} fill="#3e9a9c" cx={0} cy={124} />
@@ -151,7 +133,7 @@ export function Machine({ ideas, ideaLabel, note, shipped, label }: { ideas: Ide
               {shipped}
             </motion.span>
           </div>
-        </motion.div>
+        </div>
         <p className="mnote">{note}</p>
       </div>
     </section>

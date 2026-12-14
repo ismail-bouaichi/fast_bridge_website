@@ -17,15 +17,7 @@ export type NavLabels = {
 /** The hand-sketched circle logo; its two rings draw themselves on load. */
 export function Logo({ id = "logo", delay = 0.1 }: { id?: string; delay?: number }) {
   const ring = (d: string, w: number, i: number) => (
-    <motion.path
-      d={d}
-      fill="none"
-      stroke="#3e9a9c"
-      strokeWidth={w}
-      initial={{ pathLength: 0 }}
-      animate={{ pathLength: 1 }}
-      transition={{ duration: 1.4, delay: delay + i * 0.2, ease: "easeInOut" }}
-    />
+    <path d={d} fill="none" stroke="#3e9a9c" strokeWidth={w} pathLength={1} className="ld" style={{ animationDelay: `${delay + i * 0.2}s` }} />
   );
   return (
     <svg viewBox="0 0 60 60" aria-hidden="true" id={id}>

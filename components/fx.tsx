@@ -223,12 +223,15 @@ export function PopGroup({
 export function Proc({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 60%"] });
+  // once drawn, the line stays drawn when scrolling back up
+  const max = useRef(0);
+  const drawn = useTransform(scrollYProgress, (p) => (max.current = Math.max(max.current, p)));
   const inView = useInView(ref, { once: true, amount: 0.25 });
   return (
     <div className="proc" id="proc" ref={ref}>
       <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 96H1200" stroke="#dcd9cf" strokeWidth={3} fill="none" />
-        <motion.path d="M150 96Q300 0 450 96T750 96T1050 96" stroke="#3e9a9c" strokeWidth={4} fill="none" strokeLinecap="round" style={{ pathLength: scrollYProgress }} />
+        <motion.path d="M150 96Q300 0 450 96T750 96T1050 96" stroke="#3e9a9c" strokeWidth={4} fill="none" strokeLinecap="round" style={{ pathLength: drawn }} />
         {[150, 450, 750, 1050].map((x, i) => (
           <motion.circle
             key={x}
@@ -247,40 +250,6 @@ export function Proc({ children }: { children: ReactNode }) {
       </svg>
       {children}
     </div>
-  );
-}
-
-/** Plays on page load (hero), not on scroll. */
-export function Rise({ children, delay = 0, y = 30, className, duration = 0.8 }: { children: ReactNode; delay?: number; y?: number; className?: string; duration?: number }) {
-  return (
-    <motion.div className={className} initial={{ opacity: 0, y }} animate={{ opacity: 1, y: 0 }} transition={{ duration, delay, ease: EASE_OUT }}>
-      {children}
-    </motion.div>
-  );
-}
-
-/** One line of the hero headline sliding up out of its mask. */
-export function MaskLine({ children, i }: { children: ReactNode; i: number }) {
-  return (
-    <span className="mask">
-      <motion.span initial={{ y: "110%" }} animate={{ y: "0%" }} transition={{ duration: 1, delay: 0.15 + i * 0.12, ease: [0.16, 1, 0.3, 1] }}>
-        {children}
-      </motion.span>
-    </span>
-  );
-}
-
-/** The hand-drawn teal circle around "ideas". */
-export function IdeaRing() {
-  return (
-    <svg className="ring" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
-      <motion.path
-        d="M24 58C18 30 70 10 116 12c48 2 80 18 76 42-4 26-52 40-100 38C44 90 8 78 12 52 15 34 44 18 80 14"
-        initial={{ pathLength: 0 }}
-        animate={{ pathLength: 1 }}
-        transition={{ duration: 1.1, delay: 1, ease: "easeInOut" }}
-      />
-    </svg>
   );
 }
 
