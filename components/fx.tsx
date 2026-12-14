@@ -145,23 +145,31 @@ export function Wipe({ children, className, end = "center 45%" }: { children: Re
   );
 }
 
-/** Number that counts up from 0 when it scrolls into view (French grouping: 184 250). */
+/**
+ * Number that counts up from 0 when it scrolls into view (French grouping: 184 250).
+ * The final number is in the HTML, so search engines and slow phones never see "0".
+ */
 export function Counter({ to, duration = 1.6 }: { to: number; duration?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -8% 0px" });
   const reduce = useReducedMotion();
+  const fmt = (v: number) => Math.round(v).toLocaleString("fr-FR");
+  // once the page is running, reset to 0 if the number is still off screen, ready to count up
   useEffect(() => {
     const el = ref.current;
-    if (!inView || !el) return;
-    const fmt = (v: number) => Math.round(v).toLocaleString("fr-FR");
-    if (reduce) {
-      el.textContent = fmt(to);
-      return;
-    }
+    if (!el || reduce) return;
+    const r = el.getBoundingClientRect();
+    if (r.top > innerHeight) el.textContent = "0";
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  useEffect(() => {
+    const el = ref.current;
+    if (!inView || !el || reduce || el.textContent !== "0") return;
     const c = animate(0, to, { duration, ease: EASE_OUT, onUpdate: (v) => (el.textContent = fmt(v)) });
     return () => c.stop();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [inView, to, duration, reduce]);
-  return <span ref={ref}>0</span>;
+  return <span ref={ref}>{fmt(to)}</span>;
 }
 
 /** Children pop in one after another (bars, badges, nodes...). */

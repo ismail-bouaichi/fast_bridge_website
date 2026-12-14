@@ -75,6 +75,14 @@ const AV_RING =
   '<path d="M50 6C74 6 91 24 90 48 89 72 71 90 47 90 23 89 6 71 6 47 7 24 26 6 52 7"/><path d="M47 11C69 11 86 27 85 49 84 70 68 86 47 85 26 84 11 68 12 47 13 27 29 12 50 12"/>';
 const BARS = [60, 82, 48, 96, 70, 100, 88, 64, 92, 76, 84, 98];
 
+/** Labels of the GT Management screen mock-up, per page language. */
+const MOCK = {
+  en: { bar: "Dashboard", nav: ["Dashboard", "Quotes", "Invoices", "Stock", "Point of sale", "Accounting"], kpi: ["Sales this month", "Invoices", "Warehouses"], st: ["Paid", "Sent", "Quote"] },
+  fr: { bar: "Tableau de bord", nav: ["Tableau de bord", "Devis", "Factures", "Stock", "Caisse", "Comptabilité"], kpi: ["Ventes du mois", "Factures", "Entrepôts"], st: ["Payée", "Envoyée", "Devis"] },
+  ar: { bar: "لوحة القيادة", nav: ["لوحة القيادة", "عروض الأسعار", "الفواتير", "المخزون", "نقطة البيع", "المحاسبة"], kpi: ["مبيعات الشهر", "الفواتير", "المستودعات"], st: ["مدفوعة", "مُرسلة", "عرض سعر"] },
+} as const;
+
+
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
@@ -82,6 +90,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const c = getContent(lang);
   const rtl = lang === "ar";
   const flowArrow = rtl ? "←" : "→";
+  const mk = MOCK[lang];
 
   const h1 =
     lang === "fr" ? (
@@ -290,34 +299,33 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                     <i />
                     <i />
                     <i />
-                    <span>client.gt-management · Tableau de bord</span>
+                    <span>client.gt-management · {mk.bar}</span>
                   </div>
                   <div className="body">
                     <div className="side">
                       <b>GT Management</b>
-                      <span className="on">Tableau de bord</span>
-                      <span>Devis</span>
-                      <span>Factures</span>
-                      <span>Stock</span>
-                      <span>Caisse</span>
-                      <span>Comptabilité</span>
+                      {mk.nav.map((n, i) => (
+                        <span key={n} className={i === 0 ? "on" : undefined}>
+                          {n}
+                        </span>
+                      ))}
                     </div>
                     <div className="main">
                       <div className="kpis">
                         <div className="kpi">
-                          <small>Ventes du mois</small>
+                          <small>{mk.kpi[0]}</small>
                           <b>
                             <Counter to={184250} /> DH
                           </b>
                         </div>
                         <div className="kpi">
-                          <small>Factures</small>
+                          <small>{mk.kpi[1]}</small>
                           <b>
                             <Counter to={126} />
                           </b>
                         </div>
                         <div className="kpi">
-                          <small>Entrepôts</small>
+                          <small>{mk.kpi[2]}</small>
                           <b>
                             <Counter to={3} />
                           </b>
@@ -332,17 +340,17 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                         <div>
                           <span>FAC-2026-0412 · Riad Atlas</span>
                           <span>12 400 DH</span>
-                          <em>Payée</em>
+                          <em>{mk.st[0]}</em>
                         </div>
                         <div>
                           <span>FAC-2026-0413 · Café Nour</span>
                           <span>3 950 DH</span>
-                          <em>Envoyée</em>
+                          <em>{mk.st[1]}</em>
                         </div>
                         <div>
                           <span>DEV-2026-0198 · Bati Sud</span>
                           <span>48 000 DH</span>
-                          <em>Devis</em>
+                          <em>{mk.st[2]}</em>
                         </div>
                       </div>
                     </div>
@@ -691,7 +699,6 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           </span>
           <span className="kw">{t("Custom software development · Web apps · iOS and Android apps · Odoo ERP integration · Automation · App maintenance · Marrakech, Morocco")}</span>
           <span>
-            {t("Marrakech, Morocco ·")}{" "}
             <a href="https://www.facebook.com/profile.php?id=61590135013133" target="_blank" rel="noopener">
               Facebook
             </a>

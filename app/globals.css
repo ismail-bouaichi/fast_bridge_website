@@ -353,7 +353,7 @@ html{-webkit-text-size-adjust:100%}
 .svcar .track:active{cursor:grabbing}
 .svcard{flex:0 0 100%;background:var(--paper);border:2px solid var(--navy);border-radius:22px;box-shadow:6px 6px 0 var(--teal);padding:18px 18px 22px;display:grid;gap:10px;user-select:none}
 .svcard img{width:100%;height:auto;aspect-ratio:1.6;object-fit:contain;pointer-events:none}
-.svcard h3{font-size:24px;letter-spacing:-.02em;color:var(--teal2)}
+.svcard h3,.svcard .svh{font-size:24px;letter-spacing:-.02em;color:var(--teal2)}
 .svcard p{color:var(--mute);font-size:15.5px}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:22px}
 .dots button{all:unset;cursor:pointer;width:10px;height:10px;border-radius:999px;background:var(--rule);transition:width .3s,background .3s}
@@ -401,3 +401,4 @@ html{-webkit-text-size-adjust:100%}
 .hl{margin-inline-end:.14em}
 .hl .ring{left:-12%;width:122%}
 [dir=rtl] .hl .ring{left:-10%}
+.svcard .svh{font-weight:700;line-height:1.2}

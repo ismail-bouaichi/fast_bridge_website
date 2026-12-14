@@ -80,7 +80,8 @@ function Carousel({ svc, rtl, swipe, slide }: { svc: Service[]; rtl: boolean; sw
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={s.img} alt="" draggable={false} loading="lazy" />
-              <h3>{s.t}</h3>
+              {/* not an <h3>: the same services are already headings in the desktop list */}
+              <p className="svh">{s.t}</p>
               <p>{s.d}</p>
               <div className="tags">
                 {s.k.map((k) => (
