@@ -388,3 +388,16 @@ html{-webkit-text-size-adjust:100%}
 .lang a[lang=ar]{line-height:1;padding-bottom:4px}
 /* process track: positions are measured in JS, so no mirroring for Arabic */
 [dir=rtl] .proc svg{transform:none}
+
+/* ---------- Hero "ideas" circle: around the word, behind the letters ---------- */
+/* the mask only needs to hide what's below the line while the text slides up; afterwards it opens
+   so the circle isn't cut off at the top or bottom */
+.mask{overflow:visible;clip-path:inset(-1em -1em 0 -1em);animation:fbd-unclip .01s linear both}
+@keyframes fbd-unclip{to{clip-path:inset(-1em)}}
+.hl{isolation:isolate}
+.hl .ring{left:-13%;top:-24%;width:124%;height:150%;z-index:-1}
+.hl .ring path{stroke-width:2.6}
+@media(prefers-reduced-motion:reduce){.mask{clip-path:none;animation:none}}
+.hl{margin-inline-end:.14em}
+.hl .ring{left:-12%;width:122%}
+[dir=rtl] .hl .ring{left:-10%}

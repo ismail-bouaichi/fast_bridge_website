@@ -17,7 +17,7 @@ export function Rise({ children, delay: d = 0, className }: { children: ReactNod
 /** One line of the hero headline sliding up out of its mask. */
 export function MaskLine({ children, i }: { children: ReactNode; i: number }) {
   return (
-    <span className="mask">
+    <span className="mask" style={delay(1.15 + i * 0.12)}>
       <span style={delay(0.15 + i * 0.12)}>{children}</span>
     </span>
   );
