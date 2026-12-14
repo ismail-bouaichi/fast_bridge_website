@@ -14,7 +14,7 @@ import {
   useTransform,
   type HTMLMotionProps,
 } from "motion/react";
-import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
 const EASE_OUT = [0.22, 1, 0.36, 1] as const; // ~ power3.out
 const isRTL = () => typeof document !== "undefined" && document.documentElement.dir === "rtl";
@@ -219,35 +219,65 @@ export function PopGroup({
   );
 }
 
-/** The process section: the teal span is drawn as you scroll, nodes pop, steps rise. */
+/**
+ * The process section. Each node sits right above its "Step N" label (positions are measured
+ * from the real columns, so they stay aligned at every width and in Arabic). The teal line only
+ * arches above the track, so it never runs into the text, and it draws as you scroll.
+ */
 export function Proc({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
+  const [geo, setGeo] = useState<{ w: number; xs: number[] } | null>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 60%"] });
   // once drawn, the line stays drawn when scrolling back up
   const max = useRef(0);
   const drawn = useTransform(scrollYProgress, (p) => (max.current = Math.max(max.current, p)));
   const inView = useInView(ref, { once: true, amount: 0.25 });
+
+  useEffect(() => {
+    const box = ref.current;
+    if (!box) return;
+    const measure = () => {
+      const b = box.getBoundingClientRect();
+      const rtl = isRTL();
+      const xs = [...box.querySelectorAll<HTMLElement>(".step")].map((el) => {
+        const r = el.getBoundingClientRect();
+        return Math.round(rtl ? r.right - b.left - R - 1 : r.left - b.left + R + 1);
+      });
+      setGeo({ w: Math.round(b.width), xs });
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(box);
+    return () => ro.disconnect();
+  }, []);
+
+  const R = 11;
+  const Y = 96;
+  const d = geo?.xs.reduce((acc, x, i, a) => (i === 0 ? `M${x} ${Y}` : `${acc} Q${(a[i - 1] + x) / 2} ${Y - 92} ${x} ${Y}`), "") ?? "";
+
   return (
     <div className="proc" id="proc" ref={ref}>
-      <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 96H1200" stroke="#dcd9cf" strokeWidth={3} fill="none" />
-        <motion.path d="M150 96Q300 0 450 96T750 96T1050 96" stroke="#3e9a9c" strokeWidth={4} fill="none" strokeLinecap="round" style={{ pathLength: drawn }} />
-        {[150, 450, 750, 1050].map((x, i) => (
-          <motion.circle
-            key={x}
-            cx={x}
-            cy={96}
-            r={11}
-            fill="#f4f3ee"
-            stroke="#0f2539"
-            strokeWidth={3}
-            initial={{ scale: 0 }}
-            animate={inView ? { scale: 1 } : undefined}
-            transition={{ duration: 0.5, delay: i * 0.25, ease: [0.34, 1.8, 0.64, 1] }}
-            style={{ transformBox: "fill-box", transformOrigin: "center" }}
-          />
-        ))}
-      </svg>
+      {geo && (
+        <svg viewBox={`0 0 ${geo.w} 120`} width={geo.w} height={120} aria-hidden="true">
+          <path d={`M0 ${Y}H${geo.w}`} stroke="#dcd9cf" strokeWidth={3} fill="none" />
+          <motion.path d={d} stroke="#3e9a9c" strokeWidth={4} fill="none" strokeLinecap="round" style={{ pathLength: drawn }} />
+          {geo.xs.map((x, i) => (
+            <motion.circle
+              key={i}
+              cx={x}
+              cy={Y}
+              r={R}
+              fill="#f4f3ee"
+              stroke="#0f2539"
+              strokeWidth={3}
+              initial={{ scale: 0 }}
+              animate={inView ? { scale: 1 } : undefined}
+              transition={{ duration: 0.5, delay: i * 0.25, ease: [0.34, 1.8, 0.64, 1] }}
+              style={{ transformBox: "fill-box", transformOrigin: "center" }}
+            />
+          ))}
+        </svg>
+      )}
       {children}
     </div>
   );
