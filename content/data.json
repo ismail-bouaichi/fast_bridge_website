@@ -1,0 +1,680 @@
+{
+ "en": {
+  "meta": {
+   "title": "Fast Bridge Digital · Custom web apps, mobile apps and ERP in Marrakech",
+   "desc": "Fast Bridge Digital is a software development company in Marrakech, Morocco. We build custom web apps, iOS and Android mobile apps, Odoo ERP integrations and business automation, and look after them after launch.",
+   "locale": "en_US",
+   "home": "Fast Bridge Digital home",
+   "sections": "Sections",
+   "langnav": "Language"
+  },
+  "ui": {
+   "step": "Step",
+   "source": "Source:",
+   "li": "LinkedIn profile",
+   "copy": "Copy",
+   "copied": "Copied",
+   "sel": "Select to copy"
+  },
+  "slogan": "Connecting ideas to code",
+  "ldServices": [
+   "Custom web application development",
+   "iOS and Android mobile app development",
+   "Odoo ERP setup and integration",
+   "Business automation",
+   "App management and maintenance"
+  ],
+  "svc": [
+   {
+    "img": "/img/line-web.webp",
+    "t": "Web applications",
+    "d": "Client portals, booking systems, dashboards and back offices, built around how your team actually works.",
+    "k": [
+     "Laravel",
+     "Next.js",
+     "React"
+    ],
+    "ic": "<rect x=\"10\" y=\"16\" width=\"76\" height=\"56\" rx=\"5\"/><path d=\"M10 28h76M18 22h.01M25 22h.01M32 22h.01\"/><path d=\"M22 60V48M34 60V40M46 60V52M58 60V36\"/><path d=\"M66 44l8 8 8-14\"/>"
+   },
+   {
+    "img": "/img/line-mobile.webp",
+    "t": "Mobile applications",
+    "d": "iOS and Android apps for your customers or your staff, connected to the same data as your website.",
+    "k": [
+     "Flutter",
+     "React Native"
+    ],
+    "ic": "<rect x=\"18\" y=\"10\" width=\"32\" height=\"64\" rx=\"6\"/><rect x=\"50\" y=\"22\" width=\"30\" height=\"58\" rx=\"6\"/><path d=\"M30 16h8M26 30h16M26 38h12M58 34h14M58 42h10\"/><circle cx=\"34\" cy=\"64\" r=\"2.5\"/>"
+   },
+   {
+    "img": "/img/line-erp.webp",
+    "t": "ERP integration",
+    "d": "We set up and customise your ERP, often Odoo, so sales, stock, invoicing, HR and accounting finally share one system.",
+    "k": [
+     "Odoo",
+     "Inventory",
+     "Invoicing",
+     "Accounting"
+    ],
+    "ic": "<rect x=\"36\" y=\"36\" width=\"24\" height=\"24\" rx=\"4\"/><rect x=\"8\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"8\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M26 26l10 10M70 26 60 36M26 70l10-10M70 70 60 60\"/>"
+   },
+   {
+    "img": "/img/line-automation.webp",
+    "t": "Automation",
+    "d": "Orders, reports, reminders and data entry that run on their own, so your team stops copying numbers between tools.",
+    "k": [
+     "Workflows",
+     "APIs",
+     "Reports"
+    ],
+    "ic": "<circle cx=\"34\" cy=\"38\" r=\"14\"/><circle cx=\"34\" cy=\"38\" r=\"5\"/><circle cx=\"64\" cy=\"62\" r=\"10\"/><circle cx=\"64\" cy=\"62\" r=\"3.5\"/><path d=\"M34 18v6M34 52v6M14 38h6M48 38h6M64 46v4M64 74v4M48 62h4M76 62h4\"/>"
+   }
+  ],
+  "proj": [
+   {
+    "t": "Maroc Voyage Privé",
+    "k": "Travel website · WordPress",
+    "d": "Tour circuit pages with on-page SEO.",
+    "s": "Delivered",
+    "done": true
+   },
+   {
+    "t": "The Exceptional Furniture",
+    "k": "Catalogue · WordPress",
+    "d": "Furniture catalogue with product pages tuned for speed and SEO.",
+    "s": "Delivered",
+    "done": true
+   },
+   {
+    "t": "Le Jardin Convivial",
+    "k": "Showcase site · Shopify",
+    "d": "A clean, fast site presenting the business and its services.",
+    "s": "Delivered",
+    "done": true
+   },
+   {
+    "t": "Adnane Photography",
+    "k": "Portfolio · WordPress",
+    "d": "Photography portfolio showcasing galleries and services.",
+    "s": "Delivered",
+    "done": true
+   },
+   {
+    "t": "Bricollano",
+    "k": "Web app · Next.js",
+    "d": "Home-services platform with a simple, conversion-focused flow. React Native app in development.",
+    "s": "Delivered",
+    "done": true
+   },
+   {
+    "t": "Nagiago",
+    "k": "Mobile app · React Native",
+    "d": "A mobile app currently in the final stretch.",
+    "s": "Coming soon",
+    "done": false
+   }
+  ],
+  "steps": [
+   [
+    "Discover",
+    "We learn how your business runs today, where time is lost and what the software must do."
+   ],
+   [
+    "Design",
+    "You see the screens and a clear plan with scope, timeline and price before any code is written."
+   ],
+   [
+    "Build",
+    "We develop in short cycles and show you working software every step of the way."
+   ],
+   [
+    "Launch",
+    "We deploy, connect your data and ERP, train your team and stay on for updates."
+   ]
+  ],
+  "facts": [
+   {
+    "t": "E-invoicing is becoming mandatory",
+    "d": "The tax administration (DGI) is rolling out mandatory electronic invoicing from 2026, starting with large companies and extending to SMEs. Large companies will send invoice data straight from their ERP.",
+    "u": "https://medias24.com/?p=1661935",
+    "s": "Médias24"
+   },
+   {
+    "t": "11 billion dirhams behind Digital Morocco 2030",
+    "d": "The national strategy mobilises 11 billion dirhams between 2024 and 2026 to speed up the digital transformation of public services and the economy.",
+    "u": "https://lematin.ma/nation/digital-morocco-2030-comment-le-gouvernement-compte-gagner-le-pari/244296",
+    "s": "Le Matin"
+   },
+   {
+    "t": "Public programmes help pay for it",
+    "d": "Maroc PME’s Mowakaba programme can cover up to 80% of eligible consulting and support costs for SMEs, and up to 90% for very small businesses. Eligibility conditions apply.",
+    "u": "https://medias24.com/2020/06/26/quatre-nouveaux-programmes-dappui-a-la-relance-des-tpme-industrielles/",
+    "s": "Médias24"
+   }
+  ],
+  "people": [
+   {
+    "n": "Ismail Bouaichi",
+    "r": "Full-stack developer · ERP & integrations",
+    "b": "Builds business apps with Laravel, React/Next.js and Flutter, plus ERP (Odoo) integrations. Designed, built and deployed the GT Management SaaS ERP. Certified IT Specialist in Software Development (Certiport, Pearson VUE).",
+    "u": "https://www.linkedin.com/in/ismail-bouaichi-971714291/"
+   },
+   {
+    "n": "Younes Raqi",
+    "r": "Web developer · SEO specialist",
+    "b": "Builds fast, search-optimised websites and web apps with Laravel, Next.js, React, WordPress and Shopify. Web developer and SEO at Rayanox Events in Marrakech, with a Licence in IT from ESMA-ULCO.",
+    "u": "https://www.linkedin.com/in/younes-raqi/"
+   },
+   {
+    "n": "Amine Manssouri",
+    "r": "Developer",
+    "b": "Developer on the Fast Bridge Digital team, working with us from Rabat.",
+    "u": "https://www.linkedin.com/in/amine-manssouri-262497244/"
+   }
+  ],
+  "ideas": [
+   {
+    "i": "Online bookings for my riad",
+    "f": "routes/web.php",
+    "c": "<span class=\"c\">// guests book, you get notified</span>\n<span class=\"k\">Route</span>::post(<span class=\"s\">'/bookings'</span>, [<span class=\"k\">BookingController</span>::class, <span class=\"s\">'store'</span>]);\n\n$booking-&gt;room()-&gt;reserve($dates);\n<span class=\"k\">Notification</span>::send($owner, <span class=\"k\">new</span> NewBooking($booking));"
+   },
+   {
+    "i": "Stock that updates itself",
+    "f": "stock.service.ts",
+    "c": "<span class=\"c\">// every sale updates every warehouse</span>\n<span class=\"k\">export async function</span> onSale(order) {\n  <span class=\"k\">for</span> (<span class=\"k\">const</span> line <span class=\"k\">of</span> order.lines)\n    <span class=\"k\">await</span> stock.decrement(line.sku, line.qty);\n  <span class=\"k\">if</span> (stock.low()) alertBuyer();\n}"
+   },
+   {
+    "i": "Invoices in one click",
+    "f": "InvoiceService.php",
+    "c": "<span class=\"c\">// order in, DGI-ready invoice out</span>\n$invoice = <span class=\"k\">Invoice</span>::fromOrder($order);\n$invoice-&gt;applyTva(<span class=\"s\">20</span>);\n$invoice-&gt;toPdf()-&gt;send($client);\n$ledger-&gt;post($invoice);"
+   },
+   {
+    "i": "An app for my delivery drivers",
+    "f": "deliveries.dart",
+    "c": "<span class=\"c\">// today's route, live on every phone</span>\n<span class=\"k\">ListView</span>(\n  children: orders\n    .where((o) =&gt; o.driver == me)\n    .map((o) =&gt; <span class=\"k\">OrderCard</span>(o))\n    .toList(),\n);"
+   }
+  ],
+  "faq": [
+   [
+    "How much does a custom web app, mobile app or ERP cost?",
+    "It depends on what the software needs to do. After a first call we map your needs, then send a written quote with a fixed scope, timeline and price before any code is written, so there are no surprises."
+   ],
+   [
+    "How long does it take to build?",
+    "Small websites and tools take a few weeks; larger apps and ERP projects take longer. You get a clear timeline in the Design step, and you see working software throughout the build."
+   ],
+   [
+    "Do you work with Odoo?",
+    "Yes. We set up, customise and integrate Odoo ERP, and connect it to your website, mobile app and other tools so sales, stock, invoicing and accounting share one system."
+   ],
+   [
+    "Can you build apps for both iOS and Android?",
+    "Yes. We build cross-platform mobile apps with Flutter and React Native, so one codebase runs on iPhone and Android and connects to the same data as your website."
+   ],
+   [
+    "Do you only work with businesses in Marrakech?",
+    "No. We're based in Marrakech, with a developer in Rabat, and work with businesses across Morocco and remotely."
+   ],
+   [
+    "Can you take over and maintain an existing app or website?",
+    "Yes. We can review your current software, fix what's broken and look after it with monitoring, updates, backups and new features."
+   ],
+   [
+    "Is my business ready for mandatory e-invoicing?",
+    "Morocco's tax administration is rolling out mandatory electronic invoicing from 2026, starting with large companies. We can set up an ERP and invoicing flow that is ready to connect as the rules reach your business."
+   ]
+  ]
+ },
+ "fr": {
+  "meta": {
+   "title": "Fast Bridge Digital · Applications web, mobiles et ERP sur mesure à Marrakech",
+   "desc": "Fast Bridge Digital est une société de développement logiciel à Marrakech, au Maroc. Nous créons des applications web sur mesure, des applications mobiles iOS et Android, des intégrations ERP Odoo et des automatisations, et nous les suivons après la mise en ligne.",
+   "locale": "fr_MA",
+   "home": "Accueil Fast Bridge Digital",
+   "sections": "Rubriques",
+   "langnav": "Langue"
+  },
+  "ui": {
+   "step": "Étape",
+   "source": "Source :",
+   "li": "Profil LinkedIn",
+   "copy": "Copier",
+   "copied": "Copié",
+   "sel": "Sélectionnez pour copier"
+  },
+  "slogan": "Relier les idées au code",
+  "ldServices": [
+   "Développement d’applications web sur mesure",
+   "Développement d’applications mobiles iOS et Android",
+   "Installation et intégration de l’ERP Odoo",
+   "Automatisation des processus",
+   "Gestion et maintenance d’applications"
+  ],
+  "svc": [
+   {
+    "img": "/img/line-web.webp",
+    "t": "Applications web",
+    "d": "Espaces clients, systèmes de réservation, tableaux de bord et back-offices, pensés autour de la façon dont votre équipe travaille vraiment.",
+    "k": [
+     "Laravel",
+     "Next.js",
+     "React"
+    ],
+    "ic": "<rect x=\"10\" y=\"16\" width=\"76\" height=\"56\" rx=\"5\"/><path d=\"M10 28h76M18 22h.01M25 22h.01M32 22h.01\"/><path d=\"M22 60V48M34 60V40M46 60V52M58 60V36\"/><path d=\"M66 44l8 8 8-14\"/>"
+   },
+   {
+    "img": "/img/line-mobile.webp",
+    "t": "Applications mobiles",
+    "d": "Des applications iOS et Android pour vos clients ou vos équipes, connectées aux mêmes données que votre site.",
+    "k": [
+     "Flutter",
+     "React Native"
+    ],
+    "ic": "<rect x=\"18\" y=\"10\" width=\"32\" height=\"64\" rx=\"6\"/><rect x=\"50\" y=\"22\" width=\"30\" height=\"58\" rx=\"6\"/><path d=\"M30 16h8M26 30h16M26 38h12M58 34h14M58 42h10\"/><circle cx=\"34\" cy=\"64\" r=\"2.5\"/>"
+   },
+   {
+    "img": "/img/line-erp.webp",
+    "t": "Intégration ERP",
+    "d": "Nous installons et personnalisons votre ERP, souvent Odoo, pour que ventes, stock, facturation, RH et comptabilité partagent enfin un seul système.",
+    "k": [
+     "Odoo",
+     "Stock",
+     "Facturation",
+     "Comptabilité"
+    ],
+    "ic": "<rect x=\"36\" y=\"36\" width=\"24\" height=\"24\" rx=\"4\"/><rect x=\"8\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"8\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M26 26l10 10M70 26 60 36M26 70l10-10M70 70 60 60\"/>"
+   },
+   {
+    "img": "/img/line-automation.webp",
+    "t": "Automatisation",
+    "d": "Commandes, rapports, relances et saisies qui se font tout seuls : votre équipe arrête de recopier des chiffres entre ses outils.",
+    "k": [
+     "Workflows",
+     "API",
+     "Rapports"
+    ],
+    "ic": "<circle cx=\"34\" cy=\"38\" r=\"14\"/><circle cx=\"34\" cy=\"38\" r=\"5\"/><circle cx=\"64\" cy=\"62\" r=\"10\"/><circle cx=\"64\" cy=\"62\" r=\"3.5\"/><path d=\"M34 18v6M34 52v6M14 38h6M48 38h6M64 46v4M64 74v4M48 62h4M76 62h4\"/>"
+   }
+  ],
+  "proj": [
+   {
+    "t": "Maroc Voyage Privé",
+    "k": "Site de voyage · WordPress",
+    "d": "Pages de circuits touristiques optimisées pour le référencement.",
+    "s": "Livré",
+    "done": true
+   },
+   {
+    "t": "The Exceptional Furniture",
+    "k": "Catalogue · WordPress",
+    "d": "Catalogue de mobilier avec des fiches produits optimisées pour la vitesse et le SEO.",
+    "s": "Livré",
+    "done": true
+   },
+   {
+    "t": "Le Jardin Convivial",
+    "k": "Site vitrine · Shopify",
+    "d": "Un site clair et rapide qui présente l'entreprise et ses services.",
+    "s": "Livré",
+    "done": true
+   },
+   {
+    "t": "Adnane Photography",
+    "k": "Portfolio · WordPress",
+    "d": "Portfolio de photographe présentant galeries et prestations.",
+    "s": "Livré",
+    "done": true
+   },
+   {
+    "t": "Bricollano",
+    "k": "Application web · Next.js",
+    "d": "Plateforme de services à domicile au parcours simple et orienté conversion. Application React Native en cours de développement.",
+    "s": "Livré",
+    "done": true
+   },
+   {
+    "t": "Nagiago",
+    "k": "Application mobile · React Native",
+    "d": "Une application mobile en dernière ligne droite.",
+    "s": "Bientôt",
+    "done": false
+   }
+  ],
+  "steps": [
+   [
+    "Découvrir",
+    "Nous comprenons comment votre entreprise fonctionne aujourd'hui, où se perd le temps et ce que le logiciel doit faire."
+   ],
+   [
+    "Concevoir",
+    "Vous voyez les écrans et un plan clair avec périmètre, délai et prix avant qu'une ligne de code soit écrite."
+   ],
+   [
+    "Développer",
+    "Nous avançons par cycles courts et vous montrons un logiciel qui fonctionne à chaque étape."
+   ],
+   [
+    "Lancer",
+    "Nous déployons, connectons vos données et votre ERP, formons votre équipe et restons là pour les mises à jour."
+   ]
+  ],
+  "facts": [
+   {
+    "t": "La facture électronique devient obligatoire",
+    "d": "La DGI déploie la facturation électronique obligatoire à partir de 2026, en commençant par les grandes entreprises avant de l'étendre aux PME. Les grandes entreprises transmettront les données de facturation directement depuis leur ERP.",
+    "u": "https://medias24.com/?p=1661935",
+    "s": "Médias24"
+   },
+   {
+    "t": "11 milliards de dirhams pour Digital Morocco 2030",
+    "d": "La stratégie nationale mobilise 11 milliards de dirhams entre 2024 et 2026 pour accélérer la transformation numérique des services publics et de l’économie.",
+    "u": "https://lematin.ma/nation/digital-morocco-2030-comment-le-gouvernement-compte-gagner-le-pari/244296",
+    "s": "Le Matin"
+   },
+   {
+    "t": "Des programmes publics aident à financer",
+    "d": "Le programme Mowakaba de Maroc PME peut prendre en charge jusqu’à 80 % des coûts éligibles de conseil et d’accompagnement des PME, et jusqu’à 90 % pour les très petites entreprises. Sous conditions d’éligibilité.",
+    "u": "https://medias24.com/2020/06/26/quatre-nouveaux-programmes-dappui-a-la-relance-des-tpme-industrielles/",
+    "s": "Médias24"
+   }
+  ],
+  "people": [
+   {
+    "n": "Ismail Bouaichi",
+    "r": "Développeur full-stack · ERP et intégrations",
+    "b": "Développe des applications métier avec Laravel, React/Next.js et Flutter, ainsi que des intégrations ERP (Odoo). A conçu, développé et déployé l'ERP SaaS GT Management. Certifié IT Specialist en développement logiciel (Certiport, Pearson VUE).",
+    "u": "https://www.linkedin.com/in/ismail-bouaichi-971714291/"
+   },
+   {
+    "n": "Younes Raqi",
+    "r": "Développeur web · Spécialiste SEO",
+    "b": "Crée des sites et applications web rapides et optimisés pour le référencement avec Laravel, Next.js, React, WordPress et Shopify. Développeur web et SEO chez Rayanox Events à Marrakech, titulaire d'une licence en informatique de l'ESMA-ULCO.",
+    "u": "https://www.linkedin.com/in/younes-raqi/"
+   },
+   {
+    "n": "Amine Manssouri",
+    "r": "Développeur",
+    "b": "Développeur de l'équipe Fast Bridge Digital, il travaille avec nous depuis Rabat.",
+    "u": "https://www.linkedin.com/in/amine-manssouri-262497244/"
+   }
+  ],
+  "ideas": [
+   {
+    "i": "Des réservations en ligne pour mon riad",
+    "f": "routes/web.php",
+    "c": "<span class=\"c\">// le client réserve, vous êtes prévenu</span>\n<span class=\"k\">Route</span>::post(<span class=\"s\">'/bookings'</span>, [<span class=\"k\">BookingController</span>::class, <span class=\"s\">'store'</span>]);\n\n$booking-&gt;room()-&gt;reserve($dates);\n<span class=\"k\">Notification</span>::send($owner, <span class=\"k\">new</span> NewBooking($booking));"
+   },
+   {
+    "i": "Un stock qui se met à jour tout seul",
+    "f": "stock.service.ts",
+    "c": "<span class=\"c\">// chaque vente met à jour chaque entrepôt</span>\n<span class=\"k\">export async function</span> onSale(order) {\n  <span class=\"k\">for</span> (<span class=\"k\">const</span> line <span class=\"k\">of</span> order.lines)\n    <span class=\"k\">await</span> stock.decrement(line.sku, line.qty);\n  <span class=\"k\">if</span> (stock.low()) alertBuyer();\n}"
+   },
+   {
+    "i": "Des factures en un clic",
+    "f": "InvoiceService.php",
+    "c": "<span class=\"c\">// commande en entrée, facture prête pour la DGI</span>\n$invoice = <span class=\"k\">Invoice</span>::fromOrder($order);\n$invoice-&gt;applyTva(<span class=\"s\">20</span>);\n$invoice-&gt;toPdf()-&gt;send($client);\n$ledger-&gt;post($invoice);"
+   },
+   {
+    "i": "Une appli pour mes livreurs",
+    "f": "deliveries.dart",
+    "c": "<span class=\"c\">// la tournée du jour, sur chaque téléphone</span>\n<span class=\"k\">ListView</span>(\n  children: orders\n    .where((o) =&gt; o.driver == me)\n    .map((o) =&gt; <span class=\"k\">OrderCard</span>(o))\n    .toList(),\n);"
+   }
+  ],
+  "faq": [
+   [
+    "Combien coûte une application web, une application mobile ou un ERP sur mesure ?",
+    "Cela dépend de ce que le logiciel doit faire. Après un premier appel, nous analysons vos besoins puis envoyons un devis écrit avec un périmètre, un délai et un prix fixes avant d'écrire la moindre ligne de code : pas de mauvaise surprise."
+   ],
+   [
+    "Combien de temps faut-il pour le développer ?",
+    "Les petits sites et outils prennent quelques semaines ; les applications plus importantes et les projets ERP prennent plus de temps. Vous recevez un calendrier clair à l'étape Conception, et vous voyez le logiciel fonctionner tout au long du projet."
+   ],
+   [
+    "Travaillez-vous avec Odoo ?",
+    "Oui. Nous installons, personnalisons et intégrons l'ERP Odoo, et le connectons à votre site, votre application mobile et vos autres outils pour que ventes, stock, facturation et comptabilité partagent un seul système."
+   ],
+   [
+    "Pouvez-vous créer des applications pour iOS et Android ?",
+    "Oui. Nous créons des applications mobiles multiplateformes avec Flutter et React Native : un seul code tourne sur iPhone et Android et se connecte aux mêmes données que votre site."
+   ],
+   [
+    "Travaillez-vous uniquement avec des entreprises de Marrakech ?",
+    "Non. Nous sommes basés à Marrakech, avec un développeur à Rabat, et travaillons avec des entreprises partout au Maroc et à distance."
+   ],
+   [
+    "Pouvez-vous reprendre et maintenir une application ou un site existant ?",
+    "Oui. Nous pouvons auditer votre logiciel actuel, corriger ce qui ne fonctionne pas et en assurer le suivi : surveillance, mises à jour, sauvegardes et nouvelles fonctions."
+   ],
+   [
+    "Mon entreprise est-elle prête pour la facture électronique obligatoire ?",
+    "L'administration fiscale marocaine déploie la facturation électronique obligatoire à partir de 2026, en commençant par les grandes entreprises. Nous pouvons mettre en place un ERP et un circuit de facturation prêts à se connecter quand les règles concerneront votre entreprise."
+   ]
+  ]
+ },
+ "ar": {
+  "meta": {
+   "title": "Fast Bridge Digital · تطبيقات ويب وتطبيقات جوال وأنظمة ERP حسب الطلب في مراكش",
+   "desc": "Fast Bridge Digital شركة لتطوير البرمجيات في مراكش بالمغرب. نطوّر تطبيقات ويب حسب الطلب، وتطبيقات جوال لنظامي iOS وAndroid، وندمج أنظمة Odoo ERP، ونؤتمت عمليات الشركات، ونواكبها بعد الإطلاق.",
+   "locale": "ar_MA",
+   "home": "الصفحة الرئيسية لـ Fast Bridge Digital",
+   "sections": "الأقسام",
+   "langnav": "اللغة"
+  },
+  "ui": {
+   "step": "المرحلة",
+   "source": "المصدر:",
+   "li": "الملف على LinkedIn",
+   "copy": "نسخ",
+   "copied": "تم النسخ",
+   "sel": "حدّدوا للنسخ"
+  },
+  "slogan": "نربط الأفكار بالكود",
+  "ldServices": [
+   "تطوير تطبيقات ويب حسب الطلب",
+   "تطوير تطبيقات جوال لنظامي iOS وAndroid",
+   "تثبيت ودمج نظام Odoo ERP",
+   "أتمتة العمليات",
+   "إدارة التطبيقات وصيانتها"
+  ],
+  "svc": [
+   {
+    "img": "/img/line-web.webp",
+    "t": "تطبيقات الويب",
+    "d": "بوابات للزبناء، وأنظمة حجز، ولوحات قيادة، وواجهات إدارة، مبنية حول طريقة عمل فريقكم الفعلية.",
+    "k": [
+     "Laravel",
+     "Next.js",
+     "React"
+    ],
+    "ic": "<rect x=\"10\" y=\"16\" width=\"76\" height=\"56\" rx=\"5\"/><path d=\"M10 28h76M18 22h.01M25 22h.01M32 22h.01\"/><path d=\"M22 60V48M34 60V40M46 60V52M58 60V36\"/><path d=\"M66 44l8 8 8-14\"/>"
+   },
+   {
+    "img": "/img/line-mobile.webp",
+    "t": "تطبيقات الجوال",
+    "d": "تطبيقات iOS وAndroid لزبنائكم أو لموظفيكم، متصلة بالبيانات نفسها التي يستعملها موقعكم.",
+    "k": [
+     "Flutter",
+     "React Native"
+    ],
+    "ic": "<rect x=\"18\" y=\"10\" width=\"32\" height=\"64\" rx=\"6\"/><rect x=\"50\" y=\"22\" width=\"30\" height=\"58\" rx=\"6\"/><path d=\"M30 16h8M26 30h16M26 38h12M58 34h14M58 42h10\"/><circle cx=\"34\" cy=\"64\" r=\"2.5\"/>"
+   },
+   {
+    "img": "/img/line-erp.webp",
+    "t": "دمج أنظمة ERP",
+    "d": "نثبّت نظام ERP ونخصّصه، وغالباً Odoo، لتتشارك المبيعات والمخزون والفوترة والموارد البشرية والمحاسبة نظاماً واحداً أخيراً.",
+    "k": [
+     "Odoo",
+     "المخزون",
+     "الفوترة",
+     "المحاسبة"
+    ],
+    "ic": "<rect x=\"36\" y=\"36\" width=\"24\" height=\"24\" rx=\"4\"/><rect x=\"8\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"8\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"8\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"70\" y=\"70\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M26 26l10 10M70 26 60 36M26 70l10-10M70 70 60 60\"/>"
+   },
+   {
+    "img": "/img/line-automation.webp",
+    "t": "الأتمتة",
+    "d": "طلبيات وتقارير وتذكيرات وإدخال بيانات تتم تلقائياً، فيتوقف فريقكم عن نسخ الأرقام بين الأدوات.",
+    "k": [
+     "مسارات العمل",
+     "واجهات API",
+     "التقارير"
+    ],
+    "ic": "<circle cx=\"34\" cy=\"38\" r=\"14\"/><circle cx=\"34\" cy=\"38\" r=\"5\"/><circle cx=\"64\" cy=\"62\" r=\"10\"/><circle cx=\"64\" cy=\"62\" r=\"3.5\"/><path d=\"M34 18v6M34 52v6M14 38h6M48 38h6M64 46v4M64 74v4M48 62h4M76 62h4\"/>"
+   }
+  ],
+  "proj": [
+   {
+    "t": "Maroc Voyage Privé",
+    "k": "موقع سياحي · WordPress",
+    "d": "صفحات للجولات السياحية محسّنة لمحركات البحث.",
+    "s": "تم التسليم",
+    "done": true
+   },
+   {
+    "t": "The Exceptional Furniture",
+    "k": "كتالوج · WordPress",
+    "d": "كتالوج أثاث بصفحات منتجات محسّنة للسرعة ومحركات البحث.",
+    "s": "تم التسليم",
+    "done": true
+   },
+   {
+    "t": "Le Jardin Convivial",
+    "k": "موقع تعريفي · Shopify",
+    "d": "موقع واضح وسريع يقدّم الشركة وخدماتها.",
+    "s": "تم التسليم",
+    "done": true
+   },
+   {
+    "t": "Adnane Photography",
+    "k": "معرض أعمال · WordPress",
+    "d": "معرض أعمال لمصوّر يعرض الألبومات والخدمات.",
+    "s": "تم التسليم",
+    "done": true
+   },
+   {
+    "t": "Bricollano",
+    "k": "تطبيق ويب · Next.js",
+    "d": "منصة للخدمات المنزلية بمسار بسيط يركّز على التحويل. تطبيق React Native قيد التطوير.",
+    "s": "تم التسليم",
+    "done": true
+   },
+   {
+    "t": "Nagiago",
+    "k": "تطبيق جوال · React Native",
+    "d": "تطبيق جوال في مراحله الأخيرة.",
+    "s": "قريباً",
+    "done": false
+   }
+  ],
+  "steps": [
+   [
+    "الاكتشاف",
+    "نتعرّف على طريقة عمل شركتكم اليوم، وأين يضيع الوقت، وما يجب أن يقوم به البرنامج."
+   ],
+   [
+    "التصميم",
+    "ترون الشاشات وخطة واضحة بالنطاق والمدة والسعر قبل كتابة أي سطر من الكود."
+   ],
+   [
+    "البناء",
+    "نطوّر على مراحل قصيرة ونريكم برنامجاً يعمل في كل خطوة."
+   ],
+   [
+    "الإطلاق",
+    "ننشر البرنامج، ونربط بياناتكم ونظام ERP، وندرّب فريقكم، ونبقى معكم للتحديثات."
+   ]
+  ],
+  "facts": [
+   {
+    "t": "الفوترة الإلكترونية تصبح إلزامية",
+    "d": "تعمل المديرية العامة للضرائب على تعميم الفوترة الإلكترونية الإلزامية ابتداءً من 2026، بدءاً بالشركات الكبرى ثم المقاولات الصغيرة والمتوسطة. وسترسل الشركات الكبرى بيانات الفواتير مباشرة من نظام ERP الخاص بها.",
+    "u": "https://medias24.com/?p=1661935",
+    "s": "Médias24"
+   },
+   {
+    "t": "11 مليار درهم لاستراتيجية المغرب الرقمي 2030",
+    "d": "تعبّئ الاستراتيجية الوطنية 11 مليار درهم بين 2024 و2026 لتسريع التحول الرقمي للخدمات العمومية والاقتصاد.",
+    "u": "https://lematin.ma/nation/digital-morocco-2030-comment-le-gouvernement-compte-gagner-le-pari/244296",
+    "s": "Le Matin"
+   },
+   {
+    "t": "برامج عمومية تساعد على التمويل",
+    "d": "يمكن لبرنامج \"مواكبة\" التابع لـ Maroc PME أن يغطي حتى 80% من تكاليف الاستشارة والمواكبة المؤهلة للمقاولات الصغيرة والمتوسطة، وحتى 90% للمقاولات الصغيرة جداً، وفق شروط الأهلية.",
+    "u": "https://medias24.com/2020/06/26/quatre-nouveaux-programmes-dappui-a-la-relance-des-tpme-industrielles/",
+    "s": "Médias24"
+   }
+  ],
+  "people": [
+   {
+    "n": "Ismail Bouaichi",
+    "r": "مطوّر شامل · أنظمة ERP والدمج",
+    "b": "يطوّر تطبيقات الأعمال بـ Laravel وReact/Next.js وFlutter، إضافة إلى دمج أنظمة ERP (Odoo). صمّم وطوّر ونشر نظام GT Management السحابي. حاصل على شهادة IT Specialist في تطوير البرمجيات (Certiport، Pearson VUE).",
+    "u": "https://www.linkedin.com/in/ismail-bouaichi-971714291/"
+   },
+   {
+    "n": "Younes Raqi",
+    "r": "مطوّر ويب · متخصص في تحسين محركات البحث",
+    "b": "يبني مواقع وتطبيقات ويب سريعة ومحسّنة لمحركات البحث بـ Laravel وNext.js وReact وWordPress وShopify. مطوّر ويب ومسؤول SEO لدى Rayanox Events في مراكش، وحاصل على إجازة في المعلوميات من ESMA-ULCO.",
+    "u": "https://www.linkedin.com/in/younes-raqi/"
+   },
+   {
+    "n": "Amine Manssouri",
+    "r": "مطوّر",
+    "b": "مطوّر ضمن فريق Fast Bridge Digital، يعمل معنا من الرباط.",
+    "u": "https://www.linkedin.com/in/amine-manssouri-262497244/"
+   }
+  ],
+  "ideas": [
+   {
+    "i": "حجوزات إلكترونية لرياضي",
+    "f": "routes/web.php",
+    "c": "<span class=\"c\">// يحجز الضيف وتصلكم الإشعارات</span>\n<span class=\"k\">Route</span>::post(<span class=\"s\">'/bookings'</span>, [<span class=\"k\">BookingController</span>::class, <span class=\"s\">'store'</span>]);\n\n$booking-&gt;room()-&gt;reserve($dates);\n<span class=\"k\">Notification</span>::send($owner, <span class=\"k\">new</span> NewBooking($booking));"
+   },
+   {
+    "i": "مخزون يتحدّث تلقائياً",
+    "f": "stock.service.ts",
+    "c": "<span class=\"c\">// كل عملية بيع تحدّث كل المستودعات</span>\n<span class=\"k\">export async function</span> onSale(order) {\n  <span class=\"k\">for</span> (<span class=\"k\">const</span> line <span class=\"k\">of</span> order.lines)\n    <span class=\"k\">await</span> stock.decrement(line.sku, line.qty);\n  <span class=\"k\">if</span> (stock.low()) alertBuyer();\n}"
+   },
+   {
+    "i": "فواتير بنقرة واحدة",
+    "f": "InvoiceService.php",
+    "c": "<span class=\"c\">// طلبية تدخل وفاتورة جاهزة للضرائب تخرج</span>\n$invoice = <span class=\"k\">Invoice</span>::fromOrder($order);\n$invoice-&gt;applyTva(<span class=\"s\">20</span>);\n$invoice-&gt;toPdf()-&gt;send($client);\n$ledger-&gt;post($invoice);"
+   },
+   {
+    "i": "تطبيق لسائقي التوصيل",
+    "f": "deliveries.dart",
+    "c": "<span class=\"c\">// مسار اليوم مباشرة على كل هاتف</span>\n<span class=\"k\">ListView</span>(\n  children: orders\n    .where((o) =&gt; o.driver == me)\n    .map((o) =&gt; <span class=\"k\">OrderCard</span>(o))\n    .toList(),\n);"
+   }
+  ],
+  "faq": [
+   [
+    "كم تكلّف تطبيقات الويب أو الجوال أو أنظمة ERP حسب الطلب؟",
+    "يتوقف ذلك على ما يجب أن يقوم به البرنامج. بعد مكالمة أولى نحدد احتياجاتكم، ثم نرسل عرض سعر مكتوباً بنطاق ومدة وسعر ثابتة قبل كتابة أي سطر من الكود، فلا مفاجآت."
+   ],
+   [
+    "كم يستغرق الإنجاز؟",
+    "المواقع والأدوات الصغيرة تستغرق بضعة أسابيع، أما التطبيقات الأكبر ومشاريع ERP فتستغرق وقتاً أطول. تحصلون على جدول زمني واضح في مرحلة التصميم، وترون البرنامج يعمل طوال مدة الإنجاز."
+   ],
+   [
+    "هل تعملون بـ Odoo؟",
+    "نعم. نثبّت نظام Odoo ERP ونخصّصه وندمجه، ونربطه بموقعكم وتطبيق الجوال وأدواتكم الأخرى، لتتشارك المبيعات والمخزون والفوترة والمحاسبة نظاماً واحداً."
+   ],
+   [
+    "هل يمكنكم تطوير تطبيقات لـ iOS وAndroid معاً؟",
+    "نعم. نطوّر تطبيقات جوال متعددة المنصات بـ Flutter وReact Native، فيعمل كود واحد على iPhone وAndroid ويتصل بالبيانات نفسها التي يستعملها موقعكم."
+   ],
+   [
+    "هل تعملون فقط مع شركات مراكش؟",
+    "لا. مقرّنا في مراكش ولدينا مبرمج في الرباط، ونعمل مع شركات في مختلف أنحاء المغرب وعن بُعد."
+   ],
+   [
+    "هل يمكنكم تولّي تطبيق أو موقع قائم وصيانته؟",
+    "نعم. يمكننا مراجعة برنامجكم الحالي وإصلاح ما لا يعمل، ثم الاعتناء به بالمراقبة والتحديثات والنسخ الاحتياطية والميزات الجديدة."
+   ],
+   [
+    "هل شركتي جاهزة للفوترة الإلكترونية الإلزامية؟",
+    "تعمل الإدارة الضريبية المغربية على تعميم الفوترة الإلكترونية الإلزامية ابتداءً من 2026، بدءاً بالشركات الكبرى. يمكننا إعداد نظام ERP ومسار فوترة جاهزَين للربط حين تشمل القواعد شركتكم."
+   ]
+  ]
+ }
+}
