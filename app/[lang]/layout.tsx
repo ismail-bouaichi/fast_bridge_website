@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { LOCALES, OG_LOCALE, getContent, isLocale, type Locale } from "@/lib/i18n";
 import { mono, poppins, tajawal } from "@/lib/fonts";
 import { Providers } from "@/components/Providers";
+import { SITE_URL } from "@/lib/site";
 import "../globals.css";
 
 export const dynamicParams = false;
@@ -16,6 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   if (!isLocale(lang)) return {};
   const m = getContent(lang).meta;
   return {
+    metadataBase: new URL(SITE_URL),
     title: m.title,
     description: m.desc,
     robots: { index: true, follow: true },
@@ -23,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       canonical: `/${lang}/`,
       languages: { en: "/en/", fr: "/fr/", ar: "/ar/", "x-default": "/en/" },
     },
-    openGraph: { type: "website", siteName: "Fast Bridge Digital", title: m.title, description: m.desc, locale: OG_LOCALE[lang] },
+    openGraph: { type: "website", siteName: "Fast Bridge Digital", title: m.title, description: m.desc, locale: OG_LOCALE[lang], url: `/${lang}/` },
     twitter: { card: "summary_large_image" },
   };
 }
@@ -32,7 +34,8 @@ function jsonLd(l: Locale) {
   const c = getContent(l);
   const org = {
     "@type": "ProfessionalService",
-    "@id": "#org",
+    "@id": `${SITE_URL}/#org`,
+    url: `${SITE_URL}/${l}/`,
     name: "Fast Bridge Digital",
     slogan: c.slogan,
     description: c.meta.desc,
