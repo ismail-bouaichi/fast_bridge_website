@@ -41,7 +41,7 @@ function jsonLd(l: Locale) {
     description: c.meta.desc,
     inLanguage: l,
     email: "ismailbouaichi10@gmail.com",
-    telephone: "+212631192323",
+    telephone: "+212778413832",
     address: { "@type": "PostalAddress", streetAddress: "Unite Sup 3 NR C.M.N", addressLocality: "Marrakech", addressRegion: "Marrakech-Safi", addressCountry: "MA" },
     areaServed: { "@type": "Country", name: "Morocco" },
     availableLanguage: ["en", "fr", "ar"],
