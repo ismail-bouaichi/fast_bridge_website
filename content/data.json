@@ -107,11 +107,11 @@
     "done": true
    },
    {
-    "t": "Nagiago",
+    "t": "Naqiago",
     "k": "Mobile app · React Native",
-    "d": "A mobile app currently in the final stretch.",
-    "s": "In development",
-    "done": false
+    "d": "Car wash booking app: customers choose the place, and the washer comes to them.",
+    "s": "On Google Play",
+    "done": true
    }
   ],
   "steps": [
@@ -333,11 +333,11 @@
     "done": true
    },
    {
-    "t": "Nagiago",
+    "t": "Naqiago",
     "k": "Application mobile · React Native",
-    "d": "Une application mobile en dernière ligne droite.",
-    "s": "En développement",
-    "done": false
+    "d": "Application de réservation de lavage auto : le client choisit le lieu, le laveur se déplace.",
+    "s": "Sur Google Play",
+    "done": true
    }
   ],
   "steps": [
@@ -559,11 +559,11 @@
     "done": true
    },
    {
-    "t": "Nagiago",
+    "t": "Naqiago",
     "k": "تطبيق جوال · React Native",
-    "d": "تطبيق جوال في مراحله الأخيرة.",
-    "s": "قيد التطوير",
-    "done": false
+    "d": "تطبيق لحجز غسيل السيارات: يختار العميل المكان ويأتي إليه عامل الغسيل.",
+    "s": "على Google Play",
+    "done": true
    }
   ],
   "steps": [
