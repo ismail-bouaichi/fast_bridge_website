@@ -679,8 +679,8 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                 </div>
                 <div>
                   <small>{t("Phone")}</small>
-                  <a href="tel:+212631192323">0631-192323</a>
-                  <CopyButton value="+212631192323" copy={c.ui.copy} copied={c.ui.copied} select={c.ui.sel} />
+                  <a href="tel:+212778413832">0778-413832</a>
+                  <CopyButton value="+212778413832" copy={c.ui.copy} copied={c.ui.copied} select={c.ui.sel} />
                 </div>
                 <div>
                   <small>{t("Studio")}</small>
